@@ -1,0 +1,13 @@
+# Output repository (separate git repo)
+output/
+
+# Environment and secrets
+.env
+.env.*
+
+# Official STE PDF (never commit)
+*ASD-STE100*.pdf
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
